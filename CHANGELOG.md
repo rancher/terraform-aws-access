@@ -1,5 +1,15 @@
 # Changelog
 
+## [5.0.1](https://github.com/rancher/terraform-aws-access/compare/v5.0.0...v5.0.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump aws-actions/configure-aws-credentials from 6.2.4 to 6.3.0 ([#187](https://github.com/rancher/terraform-aws-access/issues/187)) ([172970d](https://github.com/rancher/terraform-aws-access/commit/172970d6d5fe3aa38333dac51345e3d715140fe9))
+* bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 ([#192](https://github.com/rancher/terraform-aws-access/issues/192)) ([737b0ff](https://github.com/rancher/terraform-aws-access/commit/737b0fff6261517b0c541094763d6e046e93876f))
+* bump rancher-eio/read-vault-secrets ([#189](https://github.com/rancher/terraform-aws-access/issues/189)) ([09d3bf9](https://github.com/rancher/terraform-aws-access/commit/09d3bf991b604e0a12529ea105f33dc152104c8c))
+* bump rancher-eio/read-vault-secrets ([#191](https://github.com/rancher/terraform-aws-access/issues/191)) ([3527fb7](https://github.com/rancher/terraform-aws-access/commit/3527fb780bc58dace34a97d4dff96af2818a4c61))
+
 ## [5.0.0](https://github.com/rancher/terraform-aws-access/compare/v4.0.6...v5.0.0) (2026-09-15)
 
 
